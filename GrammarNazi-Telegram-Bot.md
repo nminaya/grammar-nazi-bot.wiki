@@ -25,7 +25,7 @@ This command will list the configured settings for the bot in the current chat.
 
 ### /set_algorithm
 This command is for setting a Grammar Algorithm. Currently the bot has 3 grammar algorithms:
-1. **Internal Algorithm (BETA)**: This is the owned grammar algorithm based on our dictionary at XXXX.
+1. **Internal Algorithm (BETA)**: This is our own grammar algorithm based on our [dictionary](https://github.com/nminaya/grammar-nazi-bot/tree/master/GrammarNazi.App/Library/Dictionary).
 2. **LanguageTool API**: This is based on https://languagetool.org/
 3. **YandexSpeller API**: This is based on https://yandex.ru/dev/speller/
 
