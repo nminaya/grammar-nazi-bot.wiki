@@ -1,5 +1,3 @@
-# GrammarNazi Telegram Bot
-
 This bot analyzes each message that is sent in a Telegram chat, and if it finds any spelling mistake, it responds to the message with its corrections using the asterisk symbol (*).
 
 # Features
