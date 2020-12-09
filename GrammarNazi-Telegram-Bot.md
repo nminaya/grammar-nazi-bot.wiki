@@ -75,6 +75,6 @@ Use:
 ```/add_whitelist <word>```
 
 ### /remove_whitelist
-Remove a word to the whitelist of the current chat.
+Remove a word from the whitelist of the current chat.
 Use:
 ```/remove_whitelist <word>```
