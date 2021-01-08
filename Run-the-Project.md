@@ -2,7 +2,7 @@
 
 To run this project locally you just need to clone the repo and run the GrammarNazi.App project. 
 
-This project interacts with Twitter and Telegram. 
+This project integrates with Twitter and Telegram. 
 
 For the telegram bot, you will need to create a bot and get a [Telegram API Token](https://core.telegram.org/bots#6-botfather). You need to place the Telegram API Token in [launchSettings.json](https://github.com/nminaya/grammar-nazi-bot/blob/master/GrammarNazi.App/Properties/launchSettings.json) file.
 
