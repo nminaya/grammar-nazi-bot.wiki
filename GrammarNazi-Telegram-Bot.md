@@ -22,13 +22,17 @@ This command will resume the Bot functionality if it was stopped.
 This command will list the configured settings for the bot in the current chat.
 
 ### /set_algorithm
-This command is for setting a Grammar Algorithm. Currently the bot has 4 grammar algorithms:
+This command is for setting a Grammar Algorithm. It will show up Algorithm options to select.
+
+![/set_algorithm](https://i.ibb.co/4MntX8z/image.png)
+
+Currently the bot has 4 grammar algorithms:
 1. **Internal Algorithm (BETA)**: This is our own grammar algorithm based on our [dictionary](https://github.com/nminaya/grammar-nazi-bot/tree/master/GrammarNazi.App/Library/Dictionary).
 2. **LanguageTool API**: This is based on https://languagetool.org/
 3. **YandexSpeller API**: This is based on https://yandex.ru/dev/speller/
 4. **Datamuse API**: This is based on http://www.datamuse.com/
 
-The algorithms are enumerated, so each one has his coresponding number. To set an algorithm you must type:
+The algorithms are enumerated, so each one has his coresponding number. You also can set an algorithm typing:
 
 /set_algorithm <algorithm_number>
 
@@ -39,13 +43,17 @@ Example:
 This will set the bot to use the Internal Algorithm (BETA) for the current chat.
 
 ### /lang
-This command is for setting a language. Currently the bot supports 2 languages:
+This command is for setting a language. It will show up language options to select.
+
+![/lang](https://i.ibb.co/C07MtHL/image.png)
+
+Currently the bot supports 2 languages:
 
 0. Auto 
 1. English 
 2. Spanish
 
-The languages are enumerated, so each one has his coresponding number. To set an language you must type:
+The languages are enumerated, so each one has his coresponding number. You can also set an language typing:
 
 ```/lang <language_number>```
 
